@@ -1,0 +1,138 @@
+# Node.js dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment variables
+.env
+.env.local
+.env.development
+.env.development.local
+.env.test.local
+.env.production.local
+.env copy.development
+
+# Firebase config
+firebase-config.json
+
+# Logs
+
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+debug.log
+*.pid
+*.seed
+*.pid.lock
+
+# Build files
+dist/
+build/
+.out/
+.serverless/
+
+# Database files
+*.sqlite
+*.sqlite3
+db.json
+*.db
+
+# Temporary files
+tmp/
+temp/
+.cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Coverage reports
+coverage/
+.nyc_output/
+*.lcov
+jest-coverage/
+
+# PM2 process manager files
+pm2.log
+pm2.pid
+pids/
+
+# TypeScript & Babel
+*.tsbuildinfo
+.cache
+.babelrc
+.babelrc.js
+.babelrc.json
+.babelrc.cjs
+.babelrc.mjs
+
+# Docker
+docker-compose.override.yml
+docker-compose.yml
+.dockerignore
+
+# AWS & Cloud
+.aws/
+.cdk.staging/
+.cdk.out/
+
+# VSCode & JetBrains IDEs
+.vscode/
+.idea/
+*.iml
+
+# Linting & Formatting
+.eslintcache
+.prettierignore
+.prettiercache
+=======
+lerna-debug.log*
+.husky/_/
+
+# OS & Editor-specific files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Build & Production
+dist/
+build/
+.cache/
+.next/
+out/
+coverage/
+server/
+
+# Database & Generated files
+*.sqlite
+*.sqlite3
+*.db
+*.mdb
+*.sql
+.dump
+firebase-debug.log
+functions/node_modules
+
+# Miscellaneous
+*.tgz
+*.lock
+package-lock.json
+yarn.lock
+.pnpm-debug.log
+
+# Misc
+*.swp
+*.swo
+*.swn
