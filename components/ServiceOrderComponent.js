@@ -21,7 +21,7 @@ const ServiceOrderComponent = {
         contact: {
           phone: "9579682717",
           email: "sushantnangrepatil@gmail.com",
-          gstin: "27AIJPL3296J1ZR"
+          gstin: "-"
         },
         openingHours: "(Open Time : 11AM to 11PM MONDAY CLOSED !!)",
         logo: "/logo.png"

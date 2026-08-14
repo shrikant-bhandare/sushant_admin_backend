@@ -157,10 +157,13 @@ class EmailService {
                 📱 Sushant Computerized Mobile Repaire Center - The Iphone Technician
               </h1>
               <p style="margin: 8px 0 0; color: rgba(255,255,255,0.9); font-size: 13px;">
-                Shop No 10, Mount Unique Residency, Pashan-Sus Rd, Near Pratham WINE
+                Bramhanpuri, Near Swami Samarth Mandir, Urun Ishwarpur, Maharashtra 415409
               </p>
               <p style="margin: 4px 0 0; color: rgba(255,255,255,0.85); font-size: 13px;">
-                📞 +91 9075821821 &nbsp;
+                📞 +91 9763636381 &nbsp;
+              </p>
+              <p style="margin: 4px 0 0; color: rgba(255,255,255,0.85); font-size: 13px;">
+                🕗 Timings: 8.30 am to 8.00 pm
               </p>
             </td>
           </tr>
@@ -241,13 +244,16 @@ class EmailService {
                       <strong>Need Help?</strong>
                     </p>
                     <p style="margin: 0 0 5px;">
-                      📞 Phone: +91 9075821821
+                      📞 Phone: +91 9763636381
+                    </p>
+                    <p style="margin: 0 0 5px;">
+                      🕗 Timings: 8.30 am to 8.00 pm
                     </p>
                     // <p style="margin: 0 0 5px;">
                     //   ✉️ Email: sushantnangrepatil@gmail.comgmail.com
                     // </p>
                     <p style="margin: 0;">
-                      📍 Shop No 10, Mount Unique Residency, Pashan-Sus Rd, Near Pratham WINE
+                      📍 Bramhanpuri, Near Swami Samarth Mandir, Urun Ishwarpur, Maharashtra 415409
                     </p>
                   </td>
                   <td style="text-align: right; color: #999999; font-size: 12px;">
