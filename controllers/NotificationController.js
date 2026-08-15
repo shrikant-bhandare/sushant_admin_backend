@@ -589,7 +589,7 @@ class NotificationController {
         ticketNumber,
         deviceModel,
         serviceOrderPdfPath: serviceOrderPdfPath, // Use the path directly as provided
-        supportPhone: "+91 8623921821"
+        supportPhone: "+91 9763636381"
       };
 
       const result = await CustomerNotificationService.sendServiceOrderPdf(serviceOrderData);
@@ -750,7 +750,7 @@ class NotificationController {
         ticketNumber,
         deviceModel,
         invoicePdfPath: invoicePdfPath, // Use the path directly as provided
-        supportPhone: "+91 8623921821"
+        supportPhone: "+91 9763636381"
       };
 
       const result = await CustomerNotificationService.sendInvoicePdf(invoiceData);
@@ -1018,7 +1018,7 @@ class NotificationController {
         : '';
 
       // Build WhatsApp message with clickable short link
-      const message = `*Invoice - ${ticketNumber}*\n\nHi ${customerName || 'Valued Customer'}!\n\nYour invoice is ready.\n${formattedAmount ? `\n*Total Amount:* ${formattedAmount}\n` : ''}\n*Invoice Details:*\n- Invoice Number: ${ticketNumber}\n- Device: ${deviceModel || 'Your device'}\n- Date: ${new Date().toLocaleDateString('en-IN')}\n\nTap below to view and download your invoice:\n${redirectUrl}\n\nQuestions? Call us at: +91 8623921821\n\nThank you for choosing Sushant Computerized Mobile Repaire Center!\n\n_Sushant Computerized Mobile Repaire Center Team_`;
+      const message = `*Invoice - ${ticketNumber}*\n\nHi ${customerName || 'Valued Customer'}!\n\nYour invoice is ready.\n${formattedAmount ? `\n*Total Amount:* ${formattedAmount}\n` : ''}\n*Invoice Details:*\n- Invoice Number: ${ticketNumber}\n- Device: ${deviceModel || 'Your device'}\n- Date: ${new Date().toLocaleDateString('en-IN')}\n\nTap below to view and download your invoice:\n${redirectUrl}\n\nQuestions? Call us at: +91 9763636381\n\nThank you for choosing Sushant Computerized Mobile Repaire Center!\n\n_Sushant Computerized Mobile Repaire Center Team_`;
 
       // Get the WhatsApp service and send text-only message (no PDF attachment)
       const whatsAppService = require('../services/whatsapp/WhatsAppService');

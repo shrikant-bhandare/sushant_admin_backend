@@ -12,18 +12,17 @@ const ServiceOrderComponent = {
     return {
       companyInfo: {
         name: "Sushant Computerized Mobile Repaire Center",
-        tagline: "The Iphone Technician",
         address: {
-          line1: "Shop no.10, Mount Unique Residency, Pashan - Sus Rd,",
-          line2: "Near Pratham Wine, Mohan Nagar Co-Op Society,",
-          line3: "Baner, Pune, Maharashtra 411045"
+          line1: "Bramhanpuri, Near Swami Samarth Mandir,",
+          line2: "Urun Ishwarpur, Maharashtra 415409",
+          line3: ""
         },
         contact: {
-          phone: "9579682717",
+          phone: "9763636381",
           email: "sushantnangrepatil@gmail.com",
           gstin: "-"
         },
-        openingHours: "(Open Time : 11AM to 11PM MONDAY CLOSED !!)",
+        openingHours: "(Open Time : 8:30 AM to 8:00 PM ALL DAYS OPEN)",
         logo: "/logo.png"
       },
       orderInfo: {
@@ -215,7 +214,7 @@ const ServiceOrderComponent = {
         termsAndConditions: this.generateTermsAndConditions(),
         footer: {
           thankYouMessage: "Thank you for your business!",
-          contactInfo: "For any queries, contact us at sushantnangrepatil@gmail.com or call 9579682717."
+          contactInfo: "For any queries, contact us at sushantnangrepatil@gmail.com or call 9763636381."
         },
         metadata: {
           generatedAt: new Date().toISOString(),

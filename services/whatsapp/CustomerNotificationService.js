@@ -34,10 +34,9 @@ Your service request has been received successfully.
 2. You'll receive a detailed service report
 3. We'll keep you updated at every step
 
-📞 For any queries, contact us at: ${'+91 8623921821'}
+📞 For any queries, contact us at: ${'+91 9763636381'}
 
 Thank you for choosing Sushant Computerized Mobile Repaire Center! 🔧📱
-Sushant Computerized Mobile Repaire Center - The IPhone Technician
 
 _This is an automated message. Your order is in safe hands._`,
 
@@ -57,7 +56,7 @@ Your device diagnosis is complete. Please find the detailed service order report
 2. Decline the repair - Reply with "DECLINE"
 3. Call us for discussion
 
-📞 Questions? Call: ${'+91 8623921821'}
+📞 Questions? Call: ${'+91 9763636381'}
 
 We're waiting for your approval to proceed! 🔧
 
@@ -80,7 +79,7 @@ Great news! Our technician has started working on your device.
 
 We'll notify you once the repair is completed! 
 
-📞 Track your order or call: ${data.supportPhone || '+91 8623921821'}
+📞 Track your order or call: ${data.supportPhone || '+91 9763636381'}
 
 _Sushant Computerized Mobile Repaire Center Team_`,
 
@@ -110,7 +109,7 @@ Excellent news! Your device repair is complete and ready for pickup.
 
 Thank you for trusting Sushant Computerized Mobile Repaire Center! 🙏
 
-📞 Questions? Call: ${data.supportPhone || '+91 8623921821'}
+📞 Questions? Call: ${data.supportPhone || '+91 9763636381'}
 
 _Sushant Computerized Mobile Repaire Center Team_`,
 
@@ -131,7 +130,7 @@ Your repaired device is ready for pickup! 🎉
 ⏰ *Pickup Hours:*
 ${data.pickupHours || 'Mon-Sat: 10 AM - 8 PM\nSun: 11 AM - 6 PM'}
 
-📞 Call before visit: ${data.supportPhone || '+91 8623921821'}
+📞 Call before visit: ${data.supportPhone || '+91 9763636381'}
 
 _Sushant Computerized Mobile Repaire Center Team_`,
 
@@ -153,7 +152,7 @@ Here's an update on your device repair:
 
 ${data.nextSteps ? `🔄 *Next Steps:* ${data.nextSteps}` : ''}
 
-📞 Questions? Call: ${data.supportPhone || '+91 8623921821'}
+📞 Questions? Call: ${data.supportPhone || '+91 9763636381'}
 
 _Sushant Computerized Mobile Repaire Center Team_`,
 
@@ -172,7 +171,7 @@ This is a friendly reminder regarding your order:
 
 ${data.actionRequired ? `⚡ *Action Required:* ${data.actionRequired}` : ''}
 
-📞 Contact us: ${data.supportPhone || '+91 8623921821'}
+📞 Contact us: ${data.supportPhone || '+91 9763636381'}
 
 _Sushant Computerized Mobile Repaire Center Team_`
         };
@@ -195,7 +194,7 @@ _Sushant Computerized Mobile Repaire Center Team_`
                 deviceModel: orderData.deviceModel || 'Your device',
                 issueDescription: orderData.issueDescription || 'Device repair',
                 estimatedTime: orderData.estimatedTime || '2-3 business days',
-                supportPhone: orderData.supportPhone || process.env.SUPPORT_PHONE || '+91 8623921821'
+                supportPhone: orderData.supportPhone || process.env.SUPPORT_PHONE || '+91 9763636381'
             };
 
             const message = this.templates.orderCreated(safeData);
@@ -345,7 +344,7 @@ _Sushant Computerized Mobile Repaire Center Team_`
 
             // If no invoice was sent, send a follow-up message
             if (!invoiceSent) {
-                const followUpMessage = `📄 *Note:* Your detailed invoice will be provided at the time of pickup.\n\nFor any immediate questions about charges, please call: ${completionData.supportPhone || '9579682717'}`;
+                const followUpMessage = `📄 *Note:* Your detailed invoice will be provided at the time of pickup.\n\nFor any immediate questions about charges, please call: ${completionData.supportPhone || '9763636381'}`;
                 
                 setTimeout(async () => {
                     try {
@@ -485,7 +484,7 @@ _Sushant Computerized Mobile Repaire Center Team_`
                 orderId: serviceOrderData.orderId || serviceOrderData.ticketNumber || 'N/A',
                 ticketNumber: serviceOrderData.ticketNumber || 'N/A',
                 deviceModel: serviceOrderData.deviceModel || 'Your device',
-                supportPhone: serviceOrderData.supportPhone || process.env.SUPPORT_PHONE || '+91 8623921821'
+                supportPhone: serviceOrderData.supportPhone || process.env.SUPPORT_PHONE || '+91 9763636381'
             };
 
             // Prepare service order message
@@ -503,7 +502,7 @@ Your device diagnosis is complete. Please find the detailed service order report
 2. Decline the repair - Reply with "DECLINE"
 3. Call us for discussion
 
-📞 Questions? Call: ${safeData.supportPhone || '+91 8623921821'}
+📞 Questions? Call: ${safeData.supportPhone || '+91 9763636381'}
 
 We're waiting for your approval to proceed! 🔧
 
@@ -597,7 +596,7 @@ _Sushant Computerized Mobile Repaire Center Team_`;
                 orderId: invoiceData.orderId || invoiceData.ticketNumber || 'N/A',
                 ticketNumber: invoiceData.ticketNumber || 'N/A',
                 deviceModel: invoiceData.deviceModel || 'Your device',
-                supportPhone: invoiceData.supportPhone || process.env.SUPPORT_PHONE || '+91 8623921821'
+                supportPhone: invoiceData.supportPhone || process.env.SUPPORT_PHONE || '+91 9763636381'
             };
 //             📄 *Payment Information:*
 // Please find your detailed invoice PDF attached. This includes:

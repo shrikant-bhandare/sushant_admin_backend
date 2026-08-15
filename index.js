@@ -19,7 +19,7 @@ app.use(cors({ origin: "*" }));
 // app.use(cors({
 //   origin:  [
 //     "https://www.sushantnangrepatil.com",
-//     "https://api.iphonefixeramol.com"
+//     "https://sushantapi.repairsystm.com"
 //   ], 
 //   credentials: true
 // }));

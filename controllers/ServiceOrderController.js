@@ -277,7 +277,7 @@ Sushant Computerized Mobile Repaire Center Team`;
         issuesFound: order.items?.map(item => item.issue || item.description).join(', ') || 'Various issues',
         repairCost: ServiceOrderUtils.formatCurrency(ServiceOrderUtils.calculateOrderTotals(order).grandTotal),
         timeRequired: '2-3 business days',
-        supportPhone: '9579682717',
+        supportPhone: '9763636381',
         serviceOrderPdfPath: pdfPath
       };
 
@@ -371,7 +371,7 @@ Sushant Computerized Mobile Repaire Center Team`;
             progress: this.getStatusProgress(status),
             updateMessage: `Your service order status has been updated to ${status.toUpperCase()}`,
             nextSteps: this.getNextSteps(status),
-            supportPhone: '9579682717'
+            supportPhone: '9763636381'
           };
 
           await CustomerNotificationService.sendStatusUpdate(statusUpdateData);

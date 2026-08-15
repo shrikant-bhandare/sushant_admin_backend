@@ -41,7 +41,7 @@ class CustomerNotificationController {
                 deviceModel,
                 issueDescription,
                 estimatedTime,
-                supportPhone: supportPhone || process.env.SUPPORT_PHONE || '+1-XXX-XXX-XXXX'
+                supportPhone: supportPhone || process.env.SUPPORT_PHONE || '+91 9763636381'
             });
 
             res.json({
@@ -94,7 +94,7 @@ class CustomerNotificationController {
                 repairCost,
                 timeRequired,
                 serviceOrderPdfPath,
-                supportPhone: supportPhone || process.env.SUPPORT_PHONE || '+1-XXX-XXX-XXXX'
+                supportPhone: supportPhone || process.env.SUPPORT_PHONE || '+91 9763636381'
             });
 
             res.json({
@@ -142,7 +142,7 @@ class CustomerNotificationController {
                 deviceModel,
                 expectedCompletion,
                 currentStage,
-                supportPhone: supportPhone || process.env.SUPPORT_PHONE || '+1-XXX-XXX-XXXX'
+                supportPhone: supportPhone || process.env.SUPPORT_PHONE || '+91 9763636381'
             });
 
             res.json({
@@ -202,7 +202,7 @@ class CustomerNotificationController {
                 pickupAddress,
                 pickupTiming,
                 warrantyPeriod,
-                supportPhone: supportPhone || process.env.SUPPORT_PHONE || '+1-XXX-XXX-XXXX'
+                supportPhone: supportPhone || process.env.SUPPORT_PHONE || '+91 9763636381'
             });
 
             res.json({
@@ -252,7 +252,7 @@ class CustomerNotificationController {
                 pickupAddress,
                 amountDue,
                 pickupHours,
-                supportPhone: supportPhone || process.env.SUPPORT_PHONE || '+1-XXX-XXX-XXXX'
+                supportPhone: supportPhone || process.env.SUPPORT_PHONE || '+91 9763636381'
             });
 
             res.json({
@@ -304,7 +304,7 @@ class CustomerNotificationController {
                 progress,
                 updateMessage,
                 nextSteps,
-                supportPhone: supportPhone || process.env.SUPPORT_PHONE || '+1-XXX-XXX-XXXX'
+                supportPhone: supportPhone || process.env.SUPPORT_PHONE || '+91 9763636381'
             });
 
             res.json({
@@ -354,7 +354,7 @@ class CustomerNotificationController {
                 reminderType,
                 reminderMessage,
                 actionRequired,
-                supportPhone: supportPhone || process.env.SUPPORT_PHONE || '+1-XXX-XXX-XXXX'
+                supportPhone: supportPhone || process.env.SUPPORT_PHONE || '+91 9763636381'
             });
 
             res.json({

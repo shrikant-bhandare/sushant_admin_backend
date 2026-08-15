@@ -123,17 +123,12 @@ class ServiceOrderPDFService {
            .fillColor(accentColor)
            .text(companyInfo.name, 40, 40);
            
-        // Tagline
-        doc.fontSize(12)
-           .fillColor(primaryColor)
-           .text(companyInfo.tagline, 40, 75);
-           
         // Address details
         doc.fontSize(10)
            .fillColor(primaryColor)
-           .text(companyInfo.address.line1, 40, 95)
-           .text(companyInfo.address.line2, 40, 110)
-           .text(companyInfo.address.line3, 40, 125);
+           .text(companyInfo.address.line1, 40, 75)
+           .text(companyInfo.address.line2, 40, 90)
+           .text(companyInfo.address.line3, 40, 105);
            
         // Contact information - right aligned
         const rightX = 400;
@@ -530,8 +525,8 @@ class ServiceOrderPDFService {
            
         doc.fontSize(9)
            .fillColor(secondaryColor)
-           .text(`Phone: ${process.env.SUPPORT_PHONE || '+91-XXX-XXX-XXXX'}`, 40, footerY + 15)
-           .text(`Address: ${process.env.PICKUP_ADDRESS || 'Sushant Computerized Mobile Repaire Center Service Center'}`, 40, footerY + 27);
+           .text(`Phone: ${process.env.SUPPORT_PHONE || '+91 9763636381'}`, 40, footerY + 15)
+           .text(`Address: ${process.env.PICKUP_ADDRESS || 'Bramhanpuri, Near Swami Samarth Mandir, Urun Ishwarpur, Maharashtra 415409'}`, 40, footerY + 27);
            
         // Signature areas
         doc.fontSize(9)

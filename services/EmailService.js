@@ -154,7 +154,7 @@ class EmailService {
           <tr>
             <td style="padding: 30px 40px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border-radius: 12px 12px 0 0;">
               <h1 style="margin: 0; color: #ffffff; font-size: 28px; font-weight: 600;">
-                📱 Sushant Computerized Mobile Repaire Center - The Iphone Technician
+                📱 Sushant Computerized Mobile Repaire Center
               </h1>
               <p style="margin: 8px 0 0; color: rgba(255,255,255,0.9); font-size: 13px;">
                 Bramhanpuri, Near Swami Samarth Mandir, Urun Ishwarpur, Maharashtra 415409
@@ -259,9 +259,6 @@ class EmailService {
                   <td style="text-align: right; color: #999999; font-size: 12px;">
                     <p style="margin: 0 0 5px;">
                       Sushant Computerized Mobile Repaire Center 
-                    </p>
-                    <p style="margin: 0 0 5px;">
-                    The Iphone Technician
                     </p>
                     <p style="margin: 0;">
                       Your Trusted Repair Partner

@@ -22,7 +22,7 @@ class SaleOrderNotificationIntegration {
                 deviceModel: saleOrderData.deviceModel || 'Device repair',
                 issueDescription: saleOrderData.issueDescription || saleOrderData.problem || 'Device repair',
                 estimatedTime: saleOrderData.estimatedTime || saleOrderData.estimatedCompletionTime || '2-3 business days',
-                supportPhone: process.env.SUPPORT_PHONE || '+1-XXX-XXX-XXXX'
+                supportPhone: process.env.SUPPORT_PHONE || '+91 9763636381'
             };
 
             // Skip if no phone number
@@ -107,7 +107,7 @@ class SaleOrderNotificationIntegration {
                 // repairCost: repairCost,
                 timeRequired: diagnosisData.timeRequired || saleOrderData.estimatedCompletionTime || '2-3 business days',
                 serviceOrderPdfPath: diagnosisData.serviceOrderPdfPath || saleOrderData.serviceOrderPdfPath,
-                supportPhone: process.env.SUPPORT_PHONE || '+91 9579682717'
+                supportPhone: process.env.SUPPORT_PHONE || '+91 9763636381'
             };
 
             if (!customerData.customerPhone) {
@@ -138,7 +138,7 @@ class SaleOrderNotificationIntegration {
                 deviceModel: saleOrderData.deviceModel || `${saleOrderData.deviceType} - ${saleOrderData.deviceModel}`,
                 expectedCompletion: saleOrderData.expectedCompletionDate || saleOrderData.estimatedCompletionTime || 'Soon',
                 currentStage: saleOrderData.currentStage || 'Parts replacement in progress',
-                supportPhone: process.env.SUPPORT_PHONE || '+91 9579682717'
+                supportPhone: process.env.SUPPORT_PHONE || '+91 9763636381'
             };
 
             if (!customerData.customerPhone) {
@@ -239,10 +239,10 @@ class SaleOrderNotificationIntegration {
                 advance: advance.toFixed(2),
                 balanceDue: balanceAmount.toFixed(2),
                 invoicePdfPath: invoicePath,
-                pickupAddress: saleOrderData.pickupAddress || process.env.PICKUP_ADDRESS || 'Shop no.10, Mount Unique Residency, Pashan - Sus Rd, Near Pratham Wine, Mohan Nagar Co-Op Society, Baner, Pune, Maharashtra 411045',
+                pickupAddress: saleOrderData.pickupAddress || process.env.PICKUP_ADDRESS || 'Bramhanpuri, Near Swami Samarth Mandir, Urun Ishwarpur, Maharashtra 415409',
                 pickupTiming: saleOrderData.pickupTiming || '11 AM - 11 PM (Monday Closed)',
                 warrantyPeriod: saleOrderData.warrantyPeriod || '90 days',
-                supportPhone: process.env.SUPPORT_PHONE || '9579682717'
+                supportPhone: process.env.SUPPORT_PHONE || '9763636381'
             };
 
             if (!customerData.customerPhone) {
@@ -275,7 +275,7 @@ class SaleOrderNotificationIntegration {
                 pickupAddress: saleOrderData.pickupAddress || process.env.PICKUP_ADDRESS || 'Our service center',
                 amountDue: saleOrderData.amountDue || saleOrderData.totalAmount || saleOrderData.finalCost || 0,
                 pickupHours: saleOrderData.pickupHours || 'Mon-Sat: 10 AM - 8 PM\nSun: 11 AM - 6 PM',
-                supportPhone: process.env.SUPPORT_PHONE || '+1-XXX-XXX-XXXX'
+                supportPhone: process.env.SUPPORT_PHONE || '+91 9763636381'
             };
 
             if (!customerData.customerPhone) {
@@ -320,7 +320,7 @@ class SaleOrderNotificationIntegration {
                 progress: statusInfo.progress || saleOrderData.progress || 50,
                 updateMessage: statusInfo.updateMessage || 'Your device repair is progressing well',
                 nextSteps: statusInfo.nextSteps || null,
-                supportPhone: process.env.SUPPORT_PHONE || '9579682717'
+                supportPhone: process.env.SUPPORT_PHONE || '9763636381'
             };
 
             if (!customerData.customerPhone) {
